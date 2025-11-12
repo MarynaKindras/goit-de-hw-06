@@ -1,0 +1,19 @@
+[project]
+name = "goit-de-hw-06"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Maryna Kindras",email = "140345218+MarynaKindras@users.noreply.github.com"}
+]
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "confluent-kafka (>=2.12.2,<3.0.0)",
+    "colorama (>=0.4.6,<0.5.0)",
+    "pyspark (>=4.0.1,<5.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
